@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,2759,a=>{"use strict";var b=a.i(23686);a.i(67988),a.S([b,"createTreemapServices,G"],2759)}]);
