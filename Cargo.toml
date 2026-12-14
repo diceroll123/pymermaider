@@ -29,7 +29,7 @@ ignore = { version = "0.4.25", features = ["simd-accel"], optional = true }
 ruff_workspace = { git = "https://github.com/astral-sh/ruff.git", tag = "0.17.6", optional = true }
 rayon = { version = "1.10", optional = true }
 indexmap = "2.7.0"
-itertools = "0.15.0"
+itertools = "0.16.0"
 log = "0.4.28"
 ruff_python_ast = { git = "https://github.com/astral-sh/ruff.git", tag = "0.17.6" }
 ruff_python_codegen = { git = "https://github.com/astral-sh/ruff.git", tag = "0.17.6" }
