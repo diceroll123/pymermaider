@@ -34,7 +34,7 @@ jobs:
         if: github.event.action != 'closed'
         uses: oven-sh/setup-bun@v2
         with:
-          bun-version: '1.4'
+          bun-version: '1.5'
 
       - name: Setup Rust
         if: github.event.action != 'closed'
